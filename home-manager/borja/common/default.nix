@@ -1,9 +1,10 @@
-{ inputs, pkgs, ... }:
+{ pkgs, ... }:
 {
   imports = [
     ./fish.nix
     ./git.nix
     ./neovim.nix
+    ./opencode.nix
     ./tmux.nix
   ];
 
@@ -27,6 +28,5 @@
   programs = {
     gh.enable = true;
     devenv.enable = true;
-    opencode.enable = true;
   };
 }
