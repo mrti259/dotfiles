@@ -8,7 +8,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     home-manager = {
-      url = "github:nix-community/home-manager";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nix-index-database = {
@@ -24,11 +24,11 @@
     };
   };
 
-  outputs = {
-    nixpkgs,
-    ... } @ inputs :
-    let
-    in
+  outputs =
+    {
+      nixpkgs,
+      ...
+    }@inputs:
     {
       nixosConfigurations = {
         nixos-dell = nixpkgs.lib.nixosSystem {
