@@ -32,5 +32,6 @@
   programs = {
     gh.enable = true;
     devenv.enable = true;
+    direnv.enable = true;
   };
 }
