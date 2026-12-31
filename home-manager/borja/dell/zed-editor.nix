@@ -20,24 +20,16 @@
 
       minimap.show = "always";
       diff_view_style = "split";
-      cli_default_open_behavior = "new_window";
-
-      theme = {
-        mode = "system";
-        dark = "Ayu Dark";
-      };
+      cli_default_open_behavior = "existing_window";
 
       terminal.bell = "system";
 
-      project_panel.dock = "right";
-      outline_panel.dock = "right";
-      collaboration_panel.dock = "right";
       git_panel = {
-        dock = "right";
         tree_view = true;
         group_by = "staging";
-        diff_stats = true;
         collapse_untracked_diff = false;
+        show_count_badge = true;
+        diff_stats = true;
       };
 
       session.trust_all_worktrees = true;
@@ -53,7 +45,6 @@
         play_sound_when_agent_done = "always";
         show_turn_stats = true;
         thinking_display = "always_collapsed";
-        dock = "left";
       };
 
       agent_servers.OpenCode = {
