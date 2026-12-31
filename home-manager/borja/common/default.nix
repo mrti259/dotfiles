@@ -18,6 +18,10 @@
         source = ./dotfiles/bin/git-prune-merged;
         executable = true;
       };
+      ".agents" = {
+        source = ./dotfiles/agents;
+        recursive = true;
+      };
     };
     sessionPath = [ "$HOME/.local/bin" ];
     packages = with pkgs; [
